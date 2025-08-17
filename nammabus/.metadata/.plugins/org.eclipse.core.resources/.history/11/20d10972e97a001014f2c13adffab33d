@@ -1,0 +1,5 @@
+package com.nammabus.userservice.model;
+
+public class User {
+
+}

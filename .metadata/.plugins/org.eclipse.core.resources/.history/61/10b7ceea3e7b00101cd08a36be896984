@@ -1,0 +1,5 @@
+package com.nammabus.userservice.controller;
+
+public class AuthenticationController {
+
+}
