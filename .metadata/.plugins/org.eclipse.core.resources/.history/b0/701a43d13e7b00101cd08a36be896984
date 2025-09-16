@@ -1,5 +1,0 @@
-package com.nammabus.userservice.security;
-
-public class JwtUtil {
-
-}

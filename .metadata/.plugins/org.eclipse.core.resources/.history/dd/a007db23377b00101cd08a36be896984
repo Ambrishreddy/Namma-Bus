@@ -1,5 +1,0 @@
-package com.nammabus.userservice.config;
-
-public class SecurityConfig {
-
-}
